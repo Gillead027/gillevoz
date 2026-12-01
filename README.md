@@ -16,6 +16,7 @@
   <img alt="Electron" src="https://img.shields.io/badge/Electron-React%2019-47848F?logo=electron&logoColor=white">
   <img alt="Whisper" src="https://img.shields.io/badge/faster--whisper-CUDA-76B900?logo=nvidia&logoColor=white">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%2F11-0078D6?logo=windows&logoColor=white">
+  <a href="LICENSE"><img alt="Licença MIT" src="https://img.shields.io/badge/licen%C3%A7a-MIT-green"></a>
   <img alt="Testes" src="https://img.shields.io/badge/testes-247%20passando-2ea44f">
 </p>
 
@@ -197,6 +198,16 @@ Arquitetura detalhada e protocolo: [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 - IA de texto local para estilos (formal/casual), formatação inteligente e comandos de voz ("transforma em lista").
 - Comando de "suspender atalhos" no motor (hoje gravar um atalho novo pausa o app).
 - Mais alvos no testador de digitação (terminais e apps de chat).
+
+## Licença
+
+O código original do GilleVoz está disponível sob a [licença MIT](LICENSE).
+
+Copyright (c) 2026 Gillead Francisco dos Reis.
+
+Dependências, modelos, fontes, ícones e outros componentes de terceiros mantêm suas próprias licenças
+e avisos de direitos autorais; a licença MIT do GilleVoz não os relicencia.
+Consulte também os [avisos de terceiros](ui/AVISOS-DE-TERCEIROS.md).
 
 ## Autor
 
