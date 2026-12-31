@@ -20,6 +20,10 @@
   <img alt="Testes" src="https://img.shields.io/badge/testes-247%20passando-2ea44f">
 </p>
 
+<p align="center">
+  <img src="docs/imagens/barra.gif" width="540" alt="Flow Bar em uso: a pílula abre, os LEDs acendem com a voz durante a gravação, a transcrição roda e aparece o sinal de pronto">
+</p>
+
 > **English summary** — GilleVoz is a local, privacy-first voice dictation app for Windows. A windowless Python
 > engine records the microphone and transcribes it on the GPU with faster-whisper (`large-v3-turbo`), then types
 > the text into whatever window has focus — optionally *while you speak* (real-time mode). An Electron + React UI
@@ -50,6 +54,18 @@ própria.
 | **Flow Bar** | Pílula flutuante embaixo da tela, com um "termômetro de LED" que acende conforme o volume da voz. **Nunca rouba o foco** da janela onde você está escrevendo. |
 | **Hub** | Estatísticas (palavras, ditados, palavras por minuto, sequência de dias), histórico por dia, dicionário com trocas ("cloud code" → "Claude Code") e atalhos de texto (fala um gatilho, cola um texto pronto). |
 | **Instalador** | `GilleVoz-Setup.exe` (~120 MB) instala sem pedir administrador, traz o próprio Python, tem "Reparar" e desinstala mantendo seus dados. |
+
+## Telas
+
+<p align="center">
+  <img src="docs/imagens/hub-inicio.png" width="820" alt="Início do Hub: estatísticas de uso e histórico de ditados por dia">
+</p>
+
+| Dicionário | Atalhos de texto | Configurações |
+|---|---|---|
+| <img src="docs/imagens/hub-dicionario.png" alt="Dicionário com palavras e trocas"> | <img src="docs/imagens/hub-atalhos-de-texto.png" alt="Atalhos de texto: gatilho falado e texto pronto"> | <img src="docs/imagens/hub-configuracoes.png" alt="Configurações do GilleVoz"> |
+
+<sub>Telas reais do app, com dados de demonstração.</sub>
 
 ## Como funciona
 
